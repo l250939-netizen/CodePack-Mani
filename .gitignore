@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+.env*
+!.env.example
+coverage/
+# Future Rust engine
+crates/**/target/
+
+/local-dist/
+/public/lecture-pdf-runtime/
+/.vercel/
+/*-Windows-*.zip
+/*-Windows-*.sha256
